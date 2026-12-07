@@ -1,0 +1,1 @@
+Copies your save to a new dated folder every time you press Play, so a corrupted save or an unwanted Steam Cloud sync always has a clean copy to go back to. Works on Windows, Linux, Steam Deck and macOS.
